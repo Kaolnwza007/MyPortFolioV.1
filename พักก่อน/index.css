@@ -1,0 +1,218 @@
+
+.BG {
+    background-color: lightgray;
+    margin: 0px;
+    padding: 0px;
+}
+
+/*Barsแทบ Fix ไว้กดปุ่มเพื่อscrollรวมถึงข้อความและJs*/
+.top-header {
+  background-color: rgb(216, 203, 130);
+  border: 3px solid black;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10; /*กำหนด Layer*/
+}
+.menu-item {
+  color: rgb(185, 95, 10);
+  padding: 15px;
+  display: inline-block;
+  text-decoration: none;
+}
+.HHead { /*ขนาดของฟอนต์ Home*/
+  font-weight: 1000;
+  font-size: 20px;
+}
+.low { /*ขนาดของฟอนต์อื่นๆ*/
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/*ส่วนของ Portfolio Box*/
+.hero{
+      position:relative;
+      color:#fff;
+      /* รูปพื้นหลัง + overlay ไล่เฉดแดง */
+      background:
+        linear-gradient(135deg, rgba(123,29,29,.92), rgba(178,52,52,.92)),
+        url(Test.jpg) center/cover no-repeat;
+      padding:34px 0 24px;
+      overflow:hidden;
+      border: 5px solid black;
+}
+.Portfont {
+  color: rgb(240, 217, 88);
+}
+.content {
+  padding-top: 50px;
+}
+.box {
+  border: 5px dotted black;
+}
+.box.borderIn {
+  border: 5px dotted rgb(0, 0, 0);  /* เส้นขอบ */
+  display: inline-block;    /* ขอบล้อมเฉพาะเนื้อหา */
+  padding: 10px 20px;
+  text-align: center;       /* จัดกลาง */
+  background-color: orangered;
+  border-radius: 50px;
+}
+.box.borderIn h1 {
+  margin: 0; /* ตัด margin ที่มีมาเอง */
+}
+.box.borderIn h2 {
+  margin: 0;
+  font-size: 35px;
+  color:rgb(223, 199, 141)
+}
+
+/* หมวดของ PROFILE และตัวอักษร */
+.Pfp {
+  margin: auto;
+  border: 5px solid black;
+  gap: 10px;
+  display: flex-start;
+  margin-left: 50px;
+  width: 300px;
+  max-width: 100%;
+}
+.PfpText {
+  font-size: 25px;
+  font-weight: bold;
+  padding-left: 0px;
+  word-spacing: 60px;
+  flex-wrap: wrap;
+}  
+.TitlePfpName {
+  position: absolute;
+  left: 440px;
+  top: 300px;
+  color: brown;
+}
+.TitlePfpCont {
+    position: absolute;
+    left: 440px;
+    top: 500px;
+    color: brown;
+}
+.PositionName {
+      position: absolute;
+      left: 468px;
+      top: 350px;
+      flex-wrap: wrap;
+  }
+    .PositionName1 {
+      position: absolute;
+      top: 350px;
+      right: 600px;
+      flex-wrap: wrap;
+    }
+.PositionAge {
+    position: absolute;
+    left: 468px;
+    top: 400px;  
+    flex-wrap: wrap;
+  }
+    .PositionAge1 {
+      position: absolute;
+      right: 775px;
+      top: 400px;
+      flex-wrap: wrap;
+  }
+.PositionSex {
+    position: absolute;
+    left: 468px;
+    top: 450px;
+    flex-wrap: wrap;
+  }
+    .PositionSex1 {
+      position: absolute;
+      right: 746px;
+      top: 450px;
+      flex-wrap: wrap;
+  }
+
+  /* Contact Zone */
+.PositionIG {
+  position: absolute;
+  left: 518px;
+  top: 570px;
+}
+  .PositionIG-A{
+    position: absolute;
+    text-decoration: none;
+    left: 560px;
+    top: 570px;
+  }
+.PositionFB {
+  position: absolute;
+  left: 518px;
+  top: 640px;
+}
+  .PositionFB-A{
+    position: absolute;
+    text-decoration: none;
+    left: 650px;
+    top: 640px;
+  }
+.PositionTele {
+  position: absolute;
+  left: 518px;
+  top: 710px;
+}
+  .PositionTele-A {
+  position: absolute;
+  text-decoration: none;
+  left: 650px;
+  top: 710px;
+}
+.playpen-sans-thai-uniquifier {
+    font-family: "Playpen Sans Thai", cursive;
+    font-optical-sizing: auto;
+    font-weight: 800;
+  font-style: normal;  /* ฟอนต์ */
+}
+.IGPic {
+  margin: auto;
+  position: absolute;
+  margin-left: 0px;
+  height: 40px;
+  width: 40px;
+  margin-left: 465px;
+  top: 570px;
+}
+.FacebookPic {
+  margin: auto;
+  position: absolute;
+  margin-left: 0px;
+  height: 40px;
+  width: 40px;
+  margin-left: 465px;
+  top: 640px;
+}
+.TelephonePic {
+  margin: auto;
+  position: absolute;
+  margin-left: 0px;
+  height: 40px;
+  width: 40px;
+  margin-left: 465px;
+  top: 710px;
+}
+
+
+.RVBLogo {
+    margin: auto;
+  border: 5px solid black;
+  gap: 10px;
+  display: flex-start;
+  margin-left: 1750px;
+  margin-top: 20px;
+  width: 300px;
+  max-width: 100%;
+}
+.RVBText {
+    padding-left: 450px;
+}
